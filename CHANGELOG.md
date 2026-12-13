@@ -1,5 +1,27 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Verification output escapes Unicode format characters (#42).
+- Edit and patch paths with segments shaped like Windows short names are
+  rejected (#46), and ordinary file names that start with dots are allowed
+  (#48).
+- A planned adapter is rejected before a task is recorded (#47).
+- The state response includes the run metadata of every task instead of only the
+  latest 50 runs (#49).
+- Patch details can be loaded again after a failed request (#50).
+- JSON media types are compared in full and without case sensitivity (#53).
+- A merged pull request stays merged when webhook timestamps tie (#54).
+- A delayed older state response no longer replaces a newer one (#56), and run
+  evidence that arrives late no longer overrides newer navigation (#58).
+
+### Documentation
+
+- Design note for producing evidence in GitHub Actions (#44) and a rewritten
+  README (#45).
+
 ## 0.3.0 — A change that carries its own proof
 
 ### Added
